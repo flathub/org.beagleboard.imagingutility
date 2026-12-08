@@ -30,8 +30,8 @@ modules:
       - make package-gui-flatpak VERBOSE=1 PRE_RELEASE=0
     sources:
       - type: archive
-        url: https://github.com/beagleboard/bb-imager-rs/archive/refs/tags/1.0.22.tar.gz
-        sha256: 5151d98d3c6b847f6d295beacda8f9707eda746f6876350b0a91cb56d8d61a27
+        url: https://github.com/beagleboard/bb-imager-rs/archive/refs/tags/1.0.23.tar.gz
+        sha256: 0458a04280fdbeecb0d7dd6128ef131f8e35300f8252313dec2645cdd9ccd634
         x-checker-data:
           type: json
           url: https://api.github.com/repos/beagleboard/bb-imager-rs/releases/latest
@@ -39,8 +39,8 @@ modules:
           url-query: '@uri "https://github.com/beagleboard/bb-imager-rs/archive/refs/tags/\(.tag_name).tar.gz"'
           timestamp-query: .published_at
       - type: archive
-        url: https://github.com/beagleboard/bb-imager-rs/releases/download/1.0.22/cargo-vendor.tar.zst
-        sha256: 2a7386acae33d9ebf419e56edcc8caa3f49cbb33731351f5069310f79f952732
+        url: https://github.com/beagleboard/bb-imager-rs/releases/download/1.0.23/cargo-vendor.tar.zst
+        sha256: 8a612227d94c034f12166adfc37d0ee5ac0a82b150ba3f933cb4decb85fb5e2b
         x-checker-data:
           type: json
           url: https://api.github.com/repos/beagleboard/bb-imager-rs/releases/latest
